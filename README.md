@@ -24,11 +24,13 @@
 
 | 线路 | 链接 |
 | --- | --- |
-| **加速下载（推荐）** | **[hongguo-short-drama-0.1.16.exe](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.16/hongguo-short-drama-0.1.16.exe)** |
-| 加速备用 | [hongguo-short-drama-0.1.16.exe](https://ghproxy.net/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.16/hongguo-short-drama-0.1.16.exe) |
+| **加速下载（推荐）** | **[hongguo-short-drama-0.1.16.exe](https://ghproxy.net/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.16/hongguo-short-drama-0.1.16.exe)** |
+| 加速备用 | [hongguo-short-drama-0.1.16.exe](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.16/hongguo-short-drama-0.1.16.exe) |
 | GitHub 原链接 | [Releases v0.1.16](https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/latest) |
 
-约 511 MB · Windows 10 1809+ x64。三条都是同一个安装包，前面的线路打不开再换下一条。
+约 511 MB · Windows 10 1809+ x64。三条都是同一个安装包。
+
+文件较大，加速线路在 500 MB 附近会限速或断流。**建议用 IDM、迅雷、aria2 这类支持断点续传的下载工具**，断了点继续就能接着下，不要用浏览器直接下载。
 
 ---
 
