@@ -6,12 +6,12 @@
 
 <p align="center">
   <b>非官方桌面客户端</b> · 实时超分 · 智能补帧 · 弹幕与评论<br>
-  Windows 10 1809+ · x64 · 约 548 MB · 只发布安装包与文档，不含源码
+  Windows 10 1809+ · x64 · 约 511 MB · 只发布安装包与文档，不含源码
 </p>
 
 <p align="center">
-  <a href="https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.14/hongguo-short-drama-0.1.14.exe">
-    <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-v0.1.14-FE3846?style=for-the-badge" alt="下载 v0.1.14">
+  <a href="https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.16/hongguo-short-drama-0.1.16.exe">
+    <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-v0.1.16-FE3846?style=for-the-badge" alt="下载 v0.1.16">
   </a>
   <a href="https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/latest">
     <img src="https://img.shields.io/badge/GitHub-%E5%8F%91%E5%B8%83%E9%A1%B5-181717?style=for-the-badge&logo=github" alt="GitHub 发布页">
@@ -24,11 +24,11 @@
 
 | 线路 | 链接 |
 | --- | --- |
-| **加速下载（推荐）** | **[hongguo-short-drama-0.1.14.exe](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.14/hongguo-short-drama-0.1.14.exe)** |
-| 加速备用 | [hongguo-short-drama-0.1.14.exe](https://ghproxy.net/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.14/hongguo-short-drama-0.1.14.exe) |
-| GitHub 原链接 | [Releases v0.1.14](https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/latest) |
+| **加速下载（推荐）** | **[hongguo-short-drama-0.1.16.exe](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.16/hongguo-short-drama-0.1.16.exe)** |
+| 加速备用 | [hongguo-short-drama-0.1.16.exe](https://ghproxy.net/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.16/hongguo-short-drama-0.1.16.exe) |
+| GitHub 原链接 | [Releases v0.1.16](https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/latest) |
 
-约 548 MB · Windows 10 1809+ x64。三条都是同一个安装包，前面的线路打不开再换下一条。
+约 511 MB · Windows 10 1809+ x64。三条都是同一个安装包，前面的线路打不开再换下一条。
 
 ---
 
@@ -134,7 +134,7 @@
 
 ## 安装
 
-1. 用上面的[加速下载](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.14/hongguo-short-drama-0.1.14.exe)拿到 `hongguo-short-drama-0.1.14.exe`（约 548 MB）。
+1. 用上面的[加速下载](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.16/hongguo-short-drama-0.1.16.exe)拿到 `hongguo-short-drama-0.1.16.exe`（约 511 MB）。
 2. 双击运行。Win10 / Win11 可能弹 SmartScreen，点「更多信息 → 仍要运行」。
 3. 安装目录可改（默认装当前用户目录，不需要管理员权限）。升级直接覆盖安装，播放记录与收藏都保留。
 
@@ -143,6 +143,23 @@
 ---
 
 ## 更新记录
+
+### 0.1.16
+
+- 信息流预加载重新生效：划到下一条命中预取时立即起播，不再空等半秒。
+- 起播只转一次圈，转圈消失时画面同步出现，不再先黑一下再出画面。
+- 修复打开应用时首页短暂显示「暂无内容」。
+- 系统关闭「动画效果」时，加载转圈不再停在原地不动。
+- 播放页控制条重做：进度条悬停 / 拖动给出该时间点的画面预览；选集面板按组分栏，键盘可达。
+- 窗口位置、大小与小窗尺寸会记住（多显示器也认）；托盘菜单可直接切小窗 / 置顶。
+- 搜索建议、详情、排行、我的、历史、预约等页面统一了空态、骨架与键鼠操作。
+- 主进程新增列表 / 详情 / 榜单缓存，切回页面不再整份重拉。
+
+### 0.1.15
+
+- 原生播放窗支持 bytevc2 剧集：整集只有声音、没有画面的问题修复。
+- 清晰度菜单改由播放窗按服务端档位表拼装，切档不再回主界面取数。
+- 播放取址改单集优先，起播少绕一次批量接口（该接口已被服务端关闭）。
 
 ### 0.1.14
 
