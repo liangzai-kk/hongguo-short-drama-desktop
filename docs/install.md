@@ -15,7 +15,7 @@
 1. 下载安装包，两个渠道任选其一：
 
    - **国内加速下载**（推荐，国内网络可直连）：
-    [点击下载 hongguo-short-drama-0.1.16.exe](https://ghproxy.net/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.16/hongguo-short-drama-0.1.16.exe)
+    [点击下载 hongguo-short-drama-0.1.17.exe](https://ghproxy.net/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.17/hongguo-short-drama-0.1.17.exe)
    - [GitHub 发布页](https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/latest)：页面打不开或下载过慢时，改用上面的加速下载。
 
    安装包约 511 MB，加速线路在文件后段会限速或断流。应用内的「检查更新」支持断点续传：中途断了、或者关掉应用再打开，都会从断点接着下。
