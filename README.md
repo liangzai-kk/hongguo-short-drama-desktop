@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.17/hongguo-short-drama-0.1.17.exe">
-    <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-v0.1.17-FE3846?style=for-the-badge" alt="下载 v0.1.17">
+  <a href="https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.18/hongguo-short-drama-0.1.18.exe">
+    <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-v0.1.18-FE3846?style=for-the-badge" alt="下载 v0.1.18">
   </a>
   <a href="https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/latest">
     <img src="https://img.shields.io/badge/GitHub-%E5%8F%91%E5%B8%83%E9%A1%B5-181717?style=for-the-badge&logo=github" alt="GitHub 发布页">
@@ -24,9 +24,9 @@
 
 | 线路 | 链接 |
 | --- | --- |
-| **加速下载（推荐）** | **[hongguo-short-drama-0.1.17.exe](https://ghproxy.net/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.17/hongguo-short-drama-0.1.17.exe)** |
-| 加速备用 | [hongguo-short-drama-0.1.17.exe](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.17/hongguo-short-drama-0.1.17.exe) |
-| GitHub 原链接 | [Releases v0.1.17](https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/latest) |
+| **加速下载（推荐）** | **[hongguo-short-drama-0.1.18.exe](https://ghproxy.net/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.18/hongguo-short-drama-0.1.18.exe)** |
+| 加速备用 | [hongguo-short-drama-0.1.18.exe](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.18/hongguo-short-drama-0.1.18.exe) |
+| GitHub 原链接 | [Releases v0.1.18](https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/latest) |
 
 约 511 MB · Windows 10 1809+ x64。三条都是同一个安装包。
 
@@ -136,7 +136,7 @@
 
 ## 安装
 
-1. 用上面的[加速下载](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.17/hongguo-short-drama-0.1.17.exe)拿到 `hongguo-short-drama-0.1.17.exe`（约 511 MB）。
+1. 用上面的[加速下载](https://gh-proxy.com/https://github.com/liangzai-kk/hongguo-short-drama-desktop/releases/download/v0.1.18/hongguo-short-drama-0.1.18.exe)拿到 `hongguo-short-drama-0.1.18.exe`（约 511 MB）。
 2. 双击运行。Win10 / Win11 可能弹 SmartScreen，点「更多信息 → 仍要运行」。
 3. 安装目录可改（默认装当前用户目录，不需要管理员权限）。升级直接覆盖安装，播放记录与收藏都保留。
 
@@ -145,6 +145,13 @@
 ---
 
 ## 更新记录
+
+### 0.1.18
+
+- 扫码登录二维码加载慢、偶发不显示的问题修复。
+- 冷启动第一集长时间转圈、部分剧集取址失败的问题优化。
+- 同一集开头画面与声音重复播放一下的问题修复。
+- 播放取址失败时显示「重试」按钮，点击即可重新加载。
 
 ### 0.1.17
 
